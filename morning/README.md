@@ -5,8 +5,9 @@ Drop photos into these folders and the 8:00 morning post in THE HUB will start u
 - `cars/` - supercars (used on supercar days)
 - `yachts/` - yachts (used on yacht days)
 - `dining/` - fine dining (used on dinner days)
+- `scenic/` - scenic views: sunrises, mountains, skylines
 
-The theme rotates daily: cars, then yachts, then dining. The bot picks a random photo from that day's folder.
+The photo theme rotates daily: cars, yachts, dining, scenic. The caption is always trading motivation, whatever the photo. The bot picks a random photo from that day's folder.
 If a folder is empty, it uses a built-in set of free photos instead.
 
 Tips:
